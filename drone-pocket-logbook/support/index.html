@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Drone Pocket Logbook – Support</title>
+<meta name="description" content="Offline Quick-Reference Card, hangar and flight log for iPhone. Support and FAQ.">
+<link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A0F16;
+    --surface: #151C26;
+    --surface2: #1E2733;
+    --text: #F2F5F9;
+    --muted: #93A3B5;
+    --brand: #4C9EFF;
+    --accent: #FF9F33;
+    --separator: #2A3542;
+    --success: #34C77B;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--muted);
+    font: 17px/1.6 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  .hero {
+    text-align: center;
+    padding-bottom: 8px;
+  }
+  .hero img {
+    width: 120px;
+    height: 120px;
+    border-radius: 27px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 8px 32px rgba(0,0,0,.45);
+  }
+  h1, h2, h3 {
+    font-family: Inter, system-ui, sans-serif;
+    color: var(--text);
+    letter-spacing: -0.02em;
+  }
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 20px 0 8px;
+  }
+  .tagline {
+    color: var(--brand);
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 0 0 12px;
+  }
+  .lede {
+    max-width: 34em;
+    margin: 0 auto;
+    color: var(--muted);
+  }
+  .disclaimer {
+    margin-top: 16px;
+    font-size: .9rem;
+    color: var(--accent);
+  }
+  section {
+    margin-top: 40px;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--separator);
+    border-radius: 16px;
+  }
+  section h2 {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    color: var(--brand);
+  }
+  section h3 {
+    margin: 20px 0 6px;
+    font-size: 1.05rem;
+  }
+  ul {
+    margin: 8px 0 0;
+    padding-left: 1.2em;
+  }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  .chip {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--surface2);
+    border: 1px solid var(--separator);
+    color: var(--text);
+    font-size: .85rem;
+    font-weight: 500;
+  }
+  .empty-note {
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  .faq dt {
+    color: var(--text);
+    font-weight: 600;
+    margin-top: 16px;
+  }
+  .faq dd {
+    margin: 4px 0 0;
+  }
+  nav.legal {
+    margin-top: 40px;
+    text-align: center;
+  }
+  nav.legal a { margin: 0 12px; }
+  footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: .9rem;
+  }
+  .draft-banner {
+    background: #1a1408;
+    border: 1px solid #5a4010;
+    color: var(--accent);
+    text-align: center;
+    padding: 10px 16px;
+    font-size: .85rem;
+    font-weight: 600;
+  }
+  @media (max-width: 480px) {
+    main { padding: 40px 16px 64px; }
+    h1 { font-size: 1.7rem; }
+    section { padding: 22px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero" id="identity">
+    <img src="icon.png" width="120" height="120" alt="Drone Pocket Logbook app icon">
+    <h1>Drone Pocket Logbook</h1>
+    <p class="tagline">Your Quick-Reference Card, hangar and flight log for Part 107 pilots</p>
+    <p class="lede">An offline iPhone app that holds your Part 107 documents, drones and flight log in one place, so you can look up your details in the field.</p>
+    <p class="disclaimer">Reference copy only. Not an official FAA credential. Carry your physical certificate and ID.</p>
+    <div class="chips">
+      <span class="chip">iPhone · iOS 18</span>
+      <span class="chip">On-device only</span>
+      <span class="chip">No account</span>
+      <span class="chip">Data Not Collected</span>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>Features</h2>
+    <h3>Quick-Reference Card</h3>
+    <p>Full-screen dark card with your name, Part 107 number, recurrent due date, TRUST, FAA registration, and the active drone’s FAA reg and Remote ID. Full brightness while open; no auto-lock. Available from a floating button on every tab.</p>
+    <h3>Documents vault</h3>
+    <p>Photos or PDFs of Part 107, TRUST, FAA DroneZone registration, Remote ID declaration, waivers and authorizations (including LAANC), and insurance — each with issue and expiry dates. Files use iOS complete file protection.</p>
+    <h3>IACRA login</h3>
+    <p>Username and FTN only (never a password), stored in the Keychain on this device, gated by Face ID or passcode, and never included in exports or logs.</p>
+    <h3>Hangar</h3>
+    <p>Make, model, serial, registration, Remote ID, purchase date, firmware and status for each drone, plus a maintenance and mod log for the aircraft, batteries and props.</p>
+    <h3>Pilot log</h3>
+    <p>Date and time, location (When In Use GPS with manual fallback), drone, duration, purpose, weather (typed by hand) and notes. Search and monthly totals.</p>
+    <h3>Free and Pro</h3>
+    <ul>
+      <li><strong>Free:</strong> 1 drone with its full maintenance log, the pilot log, the Quick-Reference Card and the vault.</li>
+      <li><strong>Pro (one-time $7.99 in-app purchase):</strong> unlimited drones, CSV/PDF export and expiry reminders.</li>
+    </ul>
+    <p>No analytics. No accounts. The flight log map uses Apple Maps. As with any Apple Maps view, map images for the area on screen load from Apple. Drone Pocket Logbook doesn't collect your flight locations or send them to me or anyone else.</p>
+  </section>
+
+  <section id="audience">
+    <h2>Who it’s for</h2>
+    <p>Part 107 remote pilots who want an offline Quick-Reference Card and flight log on their iPhone.</p>
+    <ul>
+      <li>Commercial Part 107 pilots who carry certificates, registration and insurance on every job</li>
+      <li>Pilots who want renewal reminders for recurrent training, registration and insurance (Pro)</li>
+      <li>Anyone who prefers on-device storage with no cloud account</li>
+    </ul>
+  </section>
+
+  <section id="howto">
+    <h2>How to use it</h2>
+    <ol>
+      <li>Add your Part 107, TRUST, registration and other documents in the Vault.</li>
+      <li>Add your drone(s) in the Hangar and set the active drone for the Quick-Reference Card.</li>
+      <li>Log flights with location, duration, purpose and notes.</li>
+      <li>When you need your details, open the Quick-Reference Card — full screen, bright, offline.</li>
+      <li>Optionally unlock Pro for unlimited drones, export and expiry reminders.</li>
+    </ol>
+    <p>Location is used only when you tap “Use Current Location” on a flight. Notification permission is asked only when you turn on a reminder.</p>
+  </section>
+
+  <section id="testimonials">
+    <h2>What pilots say</h2>
+    <p class="empty-note">No App Store reviews yet. This section stays empty until real reviews exist.</p>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <dl class="faq">
+      <dt>Is this an official FAA credential?</dt>
+      <dd>No. It is a reference copy only. Under 14 CFR 107.7, you must have your physical remote pilot certificate and identification with you when you fly, and show them if the FAA, NTSB, TSA or a law enforcement officer asks. The app never claims a digital copy is acceptable, and it shows no FAA seal or logo.</dd>
+      <dt>Does my data leave the phone?</dt>
+      <dd>Your pilot profile, drones, flights and documents are stored on your iPhone. There is no account, no analytics and no backend. The flight log map uses Apple Maps. As with any Apple Maps view, map images for the area on screen load from Apple. Drone Pocket Logbook doesn't collect your flight locations or send them to me or anyone else. Apple handles purchases through the App Store.</dd>
+      <dt>What about IACRA?</dt>
+      <dd>Only the username and FTN are stored, in the Keychain on this device, behind Face ID or your passcode. They are never synced, logged or exported.</dd>
+      <dt>Is there a free version?</dt>
+      <dd>Yes. The app downloads free with 1 drone, the log, the Quick-Reference Card and the vault. Pro is a one-time $7.99 upgrade.</dd>
+      <dt>Where is the app available?</dt>
+      <dd>Made for iPhone (iOS 18).</dd>
+    </dl>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p>Questions, bugs or feedback? Email us and we’ll get back to you.</p>
+    <p><a href="mailto:dronelogbookapp@gmail.com">dronelogbookapp@gmail.com</a></p>
+    <p>Publisher: I Like Color</p>
+  </section>
+
+  <nav class="legal" id="legal">
+    <a href="https://j78fn4wwrs-bit.github.io/app-legal/drone-pocket-logbook/privacy-policy.html">Privacy Policy</a>
+    <a href="https://j78fn4wwrs-bit.github.io/app-legal/drone-pocket-logbook/terms-of-use.html">Terms of Use</a>
+  </nav>
+
+  <footer>© 2026 Drone Pocket Logbook · I Like Color</footer>
+</main>
+</body>
+</html>
